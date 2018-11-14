@@ -1,4 +1,4 @@
-`
+```json
 {
    "name": "Het x",
    "location": "Leuven",
@@ -20,4 +20,4 @@
 	}
     ]
 }
-`
+```
